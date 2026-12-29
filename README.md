@@ -115,7 +115,8 @@ The default scopes are `offline_access`, `user-details.read` and `account-settin
 | `OfflineAccess` | `offline_access` | Added by the Refresh Token grant type | Refresh tokens |
 | `UserDetailsRead` | `user-details.read` | User Details Read | `user()` |
 | `AccountSettingsRead` | `account-settings.read` | Account Settings Read | `accounts()` |
-| `WorkersScriptsWrite` | `workers-scripts.write` | Workers Scripts Write | Deploying Workers and Durable Objects |
+| `WorkersEdit` | `workers-scripts.edit` | Workers: Edit | Deploying Workers and Durable Objects |
+| `WorkersScriptsWrite` | `workers-scripts.write` | Workers Scripts Write | The older name for script access |
 | `ContainersWrite` | `containers.write` | Containers Write | Container applications and the Cloudflare image registry |
 | `AiRead` | `ai.read` | Workers AI Read | Running Workers AI models |
 | `AiWrite` | `ai.write` | Workers AI Write | Workers AI REST API |

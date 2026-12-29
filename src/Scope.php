@@ -7,6 +7,7 @@ enum Scope: string
     case OfflineAccess = 'offline_access';
     case UserDetailsRead = 'user-details.read';
     case AccountSettingsRead = 'account-settings.read';
+    case WorkersEdit = 'workers-scripts.edit';
     case WorkersScriptsWrite = 'workers-scripts.write';
     case ContainersWrite = 'containers.write';
     case AiRead = 'ai.read';
@@ -25,7 +26,7 @@ enum Scope: string
      */
     public static function workerContainers(): array
     {
-        return [self::WorkersScriptsWrite, self::ContainersWrite];
+        return [self::WorkersEdit, self::ContainersWrite];
     }
 
     /**

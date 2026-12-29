@@ -42,7 +42,7 @@ class CloudflareProviderTest extends TestCase
         $provider = $this->provider()->scopes([...Scope::workerContainers(), 'ai.read', Scope::AiRead]);
 
         $this->assertSame(
-            ['offline_access', 'user-details.read', 'account-settings.read', 'workers-scripts.write', 'containers.write', 'ai.read'],
+            ['offline_access', 'user-details.read', 'account-settings.read', 'workers-scripts.edit', 'containers.write', 'ai.read'],
             $provider->getScopes(),
         );
         $this->assertSame(['ai.write'], $provider->setScopes(Scope::AiWrite)->getScopes());
